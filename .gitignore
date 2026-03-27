@@ -1,0 +1,44 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# WordPress
+wp-config.php
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/backup-db/
+wp-content/advanced-cache.php
+wp-content/wp-cache-config.php
+sitemap.xml
+sitemap.xml.gz
+
+# PHP
+*.log
+error_log
+
+# Node / build tools (caso venha a usar)
+node_modules/
+package-lock.json
+yarn.lock
+dist/
+build/
+
+# ZIP de distribuição (gerado, não versionado)
+*.zip
+
+# Arquivos temporários do Notepad++
+nppBackup/
+
+# Claude Code (configurações locais)
+.claude/

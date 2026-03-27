@@ -1,0 +1,58 @@
+Aqui está o briefing completo para você colar no início da próxima conversa:
+
+---
+
+**BRIEFING — PROJETO AGENZIA (agenzia.inf.br)**
+*Faculdade Cásper Líbero — Prof. Eduardo Nunomura*
+
+**Contexto**
+Site jornalístico pedagógico no WordPress, produzido por alunos de Jornalismo. Usa tema customizado com Yoast SEO e Co-Authors Plus a instalar. Objetivo: transparência no uso de IA e legibilidade por IAs/LLMs.
+
+**Plugin desenvolvido: Declaração de Uso de IA**
+Versão atual: **1.2.1**
+Arquivos: `ia-transparente.php`, `js/ia-transparente.js`, `css/ia-transparente.css`, `css/ia-transparente-admin.css`
+Meta keys originais preservados (não alterar):
+- `_ia_transparente_geracao_titulos` (Pauta)
+- `_ia_transparente_geracao_imagens` (Apuração)
+- `_ia_transparente_geracao_texto` (Texto)
+- `_ia_transparente_geracao_midia` (Imagens/Gráficos)
+
+Meta keys novos (v1.2.1):
+- `_ia_transparente_revisao`
+- `_ia_transparente_checagem`
+- `_ia_transparente_ias_utilizadas` (array)
+- `_ia_transparente_ias_outras`
+- `_ia_transparente_justificativa`
+
+Sistema de pontuação:
+- Pauta IA=2, Apuração IA=3, Texto auxiliado=4, Texto integral=11, Imagens IA=5, Revisão IA=1, Checagem IA=1
+- 0=Autoria Humana Exclusiva / 1-3=Uso Mínimo / 4-8=Uso Moderado / 9+=Alto Uso
+
+**Regra crítica:** nunca renomear meta keys existentes — há posts publicados com dados salvos.
+
+**CSS do admin está embutido inline no PHP** (não depende de arquivo externo) usando seletor `#ia_transparente_meta_box` com `!important`.
+
+**Pendências — executar nesta ordem:**
+
+1. **JSON-LD no plugin** — adicionar função PHP que emite bloco `<script type="application/ld+json">` no `<head>` de cada post com os dados de uso de IA em formato Schema.org/NewsArticle. ~30-40 linhas, adição ao `ia-transparente.php`.
+
+2. **Schema.org enriquecido** — snippet PHP separado (ou plugin) para emitir `NewsMediaOrganization` e `NewsArticle` completos, complementando o que o Yoast já gera.
+
+3. **`robots.txt` corrigido** — arquivo atual está em português, comandos inválidos. Reescrever em inglês com `User-agent`, `Disallow`, `Allow`, `Sitemap`. Manter permissões para GPTBot, ChatGPT-User, Claude-bot, Applebot-Extended, CCBot.
+
+4. **`llms.txt` corrigido** — versão atual tem: links de posts vazios (sem URL), lixo de WooCommerce (produtos demo), descrição genérica do Yoast. Reescrever com descrição editorial da Agenzia, todos os posts com URLs completas, sem produtos.
+
+5. **Guia prático para alunos** — documento orientando: preenchimento do perfil de autor no WordPress (nome completo, bio, LinkedIn), importância para autoridade e indexação por IAs.
+
+6. **Plugin Co-Authors Plus** — instalar e configurar para permitir múltiplas assinaturas por post. Orientar alunos sobre uso.
+
+7. **README para GitHub** — documentar o plugin com filosofia pedagógica, decisões de design (ex: peso 5 para imagens), contexto da Cásper Líbero.
+
+**Infraestrutura**
+- Upload de plugins via ZIP pelo painel WordPress
+- Arquivos editados no Notepad++
+- Pasta local: `C:\Users\Eduardo Nunomura\Desktop\Plugin Agenzia\ia-transparente\`
+
+---
+
+Salva isso num arquivo de texto na pasta `Plugin Agenzia` e cola no início da próxima conversa. Bom descanso, professor!
