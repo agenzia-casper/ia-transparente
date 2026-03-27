@@ -1,8 +1,8 @@
 # IA Transparente — Plugin WordPress
 
-**Declaração de Uso de Inteligência Artificial para sites jornalísticos**
+**Declaração de uso de inteligência artificial para sites jornalísticos**
 
-Desenvolvido para o site **Agenzia** (agenzia.inf.br), projeto pedagógico da **Faculdade Cásper Líbero** sob coordenação do Prof. Eduardo Nunomura.
+Desenvolvido para o site **Agenzia** (agenzia.inf.br), projeto pedagógico da **Faculdade Cásper Líbero** sob coordenação do professor Eduardo Nunomura
 
 ---
 
