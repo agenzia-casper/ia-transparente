@@ -89,6 +89,17 @@ ia-transparente/
 
 ---
 
+## Contribuição e alfabetização digital
+
+Este projeto é um laboratório vivo do Projeto Agenzia, da Faculdade Cásper Líbero. Alunos e pesquisadores são encorajados a participar do seu desenvolvimento. Se você encontrou um bug, quer sugerir uma melhoria no código ou acredita que os pesos da pontuação (ex: Pauta=2, Texto=11) devem ser debatidos e alterados, utilize as ferramentas do GitHub:
+
+- **[Issues](../../issues):** Para relatar problemas ou sugerir novos critérios editoriais.
+- **[Pull Requests](../../pulls):** Para propor alterações diretas no código ou na documentação.
+
+Participar aqui é o estágio final da sua alfabetização digital — e não se esqueça: a transparência algorítmica é um processo em constante construção coletiva.
+
+---
+
 ## Versão
 
 **1.2.1** — Licença: GPL v2 ou posterior
